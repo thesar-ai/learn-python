@@ -5,3 +5,5 @@ angka = [10, 20, 30, 40]
 terakhir = angka.pop(3)
 print(terakhir)
 print(angka)
+
+#tesgit
