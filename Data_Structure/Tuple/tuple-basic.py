@@ -8,3 +8,4 @@ print(20 in mahasiswa)
 print(mahasiswa[:2])
 
 # intinya tuple itu sama aja kek list tapi sifatnya fix jadi ga ada append atau pop
+# contoh: mahasiswa[0] = "Drake" nah itu gabisa karena nilai tuple fix
